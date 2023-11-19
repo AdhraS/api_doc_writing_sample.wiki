@@ -25,7 +25,7 @@ See the status of any credit card using balance.
 GET operation allows you with this request.
 End point for this operation:
 
-{{baseUrl}}/v1/balance
+`**{{baseUrl}}/v1/balance**`
 
 
 
