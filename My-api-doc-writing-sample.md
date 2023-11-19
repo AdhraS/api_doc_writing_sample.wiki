@@ -1,0 +1,23 @@
+This is the technical writing portfolio of Adhra.
+
+# Sample stripe API documentation.
+## Introduction
+-> What is Stripe? What is this API all about?
+...Use this url to connect the API.
+Dont forget to register before using the API.
+
+## How to authenticate to the stripe API.
+follow the steps given below. 
+stripe API supports following types of APIs.
+-bearer token
+example
+
+##request and responses of the stripe API
+request
+response
+
+##functionality
+what you can do with this particular API
+As a developer you can use this API to check balance, bounces etc.
+
+
