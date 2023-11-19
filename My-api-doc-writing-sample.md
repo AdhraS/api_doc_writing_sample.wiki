@@ -16,6 +16,10 @@ for example
 request
 response
 
+##functionality
+what you can do with this particular API
+As a developer you can use this API to check balance, bounces etc.
+
 ###Balance
 See the status of any credit card using balance.
 GET operation allows you with this request.
@@ -23,8 +27,6 @@ End point for this operation:
 
 {{baseUrl}}/v1/balance
 
-##functionality
-what you can do with this particular API
-As a developer you can use this API to check balance, bounces etc.
+
 
 
