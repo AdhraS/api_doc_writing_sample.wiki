@@ -29,9 +29,11 @@ End point for this operation:
 
 Response will return standard code:
 Response Code `200: OK`
+`code 400 : Bad Request`
 
 `{ "object": "balance", "available": [ { "amount": 0, "currency": "inr", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "inr", "source_types": { "card": 0 } } ] }`
 
+### Responses
 {
     "object": "balance",
     "available": [
@@ -54,6 +56,9 @@ Response Code `200: OK`
         }
     ]
 }
+
+#### Parameters
+parameter 1: scenario; type; example..
 
 
 
