@@ -10,11 +10,18 @@ Dont forget to register before using the API.
 follow the steps given below. 
 stripe API supports following types of APIs.
 -bearer token
-example
+for example
 
 ##request and responses of the stripe API
 request
 response
+
+###Balance
+See the status of any credit card using balance.
+GET operation allows you with this request.
+End point for this operation:
+
+{{baseUrl}}/v1/balance
 
 ##functionality
 what you can do with this particular API
